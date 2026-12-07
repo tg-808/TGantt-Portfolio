@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A minimal redesign of Zara's mobile app. Focusing on user-experience while maintaining Zara's brand identity.">
+    <meta name="theme-color" content="#11120f">
+    <title>Zara App Redesign - Travis Gantt</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <script src="case-study-navigation.js"></script>
+</head>
+<body>
+    <header class="site-header" id="top">
+        <a class="wordmark" href="index.html#home" aria-label="Travis Gantt, home">TG</a>
+        <nav class="primary-nav" aria-label="Main navigation">
+            <a href="index.html#work" aria-current="page">Work</a>
+            <a href="about.html">About</a>
+            <a class="nav-contact" href="images/About/TravisGantt_Resume.pdf" download>Resume</a>
+        </nav>
+    </header>
+
+    <main>
+        <article>
+            <section class="case-hero page-wrap" aria-labelledby="case-title">
+                <a class="case-back-link" href="index.html#work"><span aria-hidden="true">←</span> All case studies</a>
+                <div class="case-overview">
+                    <div class="case-intro">
+                        <h1 id="case-title">Zara App Redesign</h1>
+                        <p class="case-summary">A minimal redesign of Zara's mobile app. Focusing on user-experience while maintaining Zara's brand identity.</p>
+                        <dl class="case-facts">
+                            <div><dt>Problem</dt><dd>Zara's app design sacrifices usability for aesthetics.</dd></div>
+                            <div><dt>Solution</dt><dd>Edits to the app's design that allow for aesthetics and functionality to coexist.</dd></div>
+                        </dl>
+                        <dl class="case-meta">
+                            <div><dt>Role</dt><dd>UX Researcher, UX/UI Designer</dd></div>
+                            <div><dt>Tools</dt><dd>Figma</dd></div>
+                            <div><dt>Timeline</dt><dd>Oct 2026</dd></div>
+                            <div><dt>Type</dt><dd>Redesign, Mobile App</dd></div>
+                        </dl>
+                    </div>
+                    <figure class="case-cover project-visual--sand">
+                        <img src="images/ZaraRemake/ZaraMockup.png" alt="Preview images of Zara mobile app redesign.">
+                    </figure>
+                </div>
+            </section>
+
+            <nav class="case-contents page-wrap" aria-label="Case study sections">
+                <a href="#challenge">The Why?</a>
+                <a href="#process">Process</a>
+                <a href="#design">Design</a>
+            </nav>
+
+            <div class="case-content page-wrap">
+                <section class="case-section" id="challenge">
+                    <div class="case-section-heading">
+                        <h3>The Why?</h3>
+                    </div>
+                    <div class="case-section-copy">
+                        <p>I felt that Zara's app design was not very user-friendly. It seemed to prioritize its aesthetic and visual identity over usability and user experience.</p>
+                        <p>My goal was to redesign the app to be more intuitive and user-friendly, while still maintaining Zara's brand identity and visual style.</p>
+                    </div>
+                </section>
+
+                <section class="case-section" id="process">
+                    <div class="case-section-heading">
+                        <h3>Process</h3>
+                    </div>
+                    <div class="case-section-copy">
+                        <h4>Surveying potential users.</h4>
+                        <p>I surveyed 6 people between the ages of 19 and 34 to browse Zara's original mobile app and describe what they did and did not like about it.</p>
+                        <p>The general consensus was that Zara's app, while simplistic in design, lacked many user-friendly elements which caused a bit of user friction amongst most of the survey participants.</p>
+                        <figure class="survey-quote-card" data-quote-carousel role="region" aria-roledescription="carousel" aria-label="Survey participant quotes">
+                            <figcaption>Users thoughts on the original app</figcaption>
+                            <div class="survey-quote-tabs" role="tablist" aria-label="Survey quotes">
+                                <button class="survey-quote-tab" id="zara-quote-tab-1" type="button" role="tab" aria-label="Show quote 1" aria-controls="zara-quote-panel-1" aria-selected="true" tabindex="0" data-quote-tab></button>
+                                <button class="survey-quote-tab" id="zara-quote-tab-2" type="button" role="tab" aria-label="Show quote 2" aria-controls="zara-quote-panel-2" aria-selected="false" tabindex="-1" data-quote-tab></button>
+                                <button class="survey-quote-tab" id="zara-quote-tab-3" type="button" role="tab" aria-label="Show quote 3" aria-controls="zara-quote-panel-3" aria-selected="false" tabindex="-1" data-quote-tab></button>
+                            </div>
+                            <div class="survey-quote-panel" id="zara-quote-panel-1" role="tabpanel" aria-labelledby="zara-quote-tab-1" data-quote-panel>
+                                <blockquote><p>&ldquo;I literally wouldn't know what some of these symbols did without clicking them first.&rdquo;</p></blockquote>
+                            </div>
+                            <div class="survey-quote-panel" id="zara-quote-panel-2" role="tabpanel" aria-labelledby="zara-quote-tab-2" data-quote-panel hidden>
+                                <blockquote><p>&ldquo;The menu and search buttons kind of take you to similar pages.&rdquo;</p></blockquote>
+                            </div>
+                            <div class="survey-quote-panel" id="zara-quote-panel-3" role="tabpanel" aria-labelledby="zara-quote-tab-3" data-quote-panel hidden>
+                                <blockquote><p>&ldquo;I didn't like how pressing the picture on the main page just opens another catalogue.&rdquo;</p></blockquote>
+                            </div>
+                        </figure>
+                    </div>
+                </section>
+
+                <section class="case-section case-design-section" id="design">
+                    <div class="case-design-heading">
+                        <div>
+                            <h3>Design</h3>
+                        </div>
+                    </div>
+                    <div class="design-gallery-viewport" role="region" aria-label="Five Backlog app design screens">
+                        <ol class="design-gallery">
+                            <li>
+                                <figure class="design-screen">
+                                    <button class="design-image-button" type="button" aria-label="Enlarge the Home screen image">
+                                        <img class="design-screen-image" src="images/ZaraRemake/Zara_Home.png" alt="Zara home screen">
+                                    </button>
+                                    <figcaption>Home screen</figcaption>
+                                </figure>
+                            </li>
+                            <li>
+                                <figure class="design-screen">
+                                    <button class="design-image-button" type="button" aria-label="Enlarge the Search page image">
+                                        <img class="design-screen-image" src="images/ZaraRemake/Zara_Search.png" alt="Zara search page">
+                                    </button>
+                                    <figcaption>Search page</figcaption>
+                                </figure>
+                            </li>
+                            <li>
+                                <figure class="design-screen">
+                                    <button class="design-image-button" type="button" aria-label="Enlarge the User Profile image">
+                                        <img class="design-screen-image" src="images/ZaraRemake/Zara_Search2.png" alt="SecondZara search page">
+                                    </button>
+                                    <figcaption>Open Search</figcaption>
+                                </figure>
+                            </li>
+                            <li>
+                                <figure class="design-screen">
+                                    <button class="design-image-button" type="button" aria-label="Enlarge the Collections overview image">
+                                        <img class="design-screen-image" src="images/ZaraRemake/Zara_Clothing Focus.png" alt="Zara clothing focus page">
+                                    </button>
+                                    <figcaption>Clothing Focus</figcaption>
+                                </figure>
+                            </li>
+                            <li>
+                                <figure class="design-screen">
+                                    <button class="design-image-button" type="button" aria-label="Enlarge the Game details page image">
+                                        <img class="design-screen-image" src="images/ZaraRemake/Zara_Bag.png" alt="Zara bag page">
+                                    </button>
+                                    <figcaption>Bag</figcaption>
+                                </figure>
+                            </li>
+                        </ol>
+                    </div>
+                    <div class="case-design-copy page-wrap">
+                        <div class="case-section-copy">
+                            <p>My purpose here was not to reinvent the wheel. I focused more on just improving the user experience features of the app while making sure it still held the same visual identity that Zara is known for.</p>
+                            <p> I added design elements such as lines to indicate where a user is in their app journey, a clearer favorite button, and consistent navigation icon designs. Every tweak to the app's design was implemented in order to balance functionality and the pre-defined aesthetics.</p>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </article>
+
+        <section class="contact-section page-wrap" id="contact">
+            <h2>Let's Connect!</h2>
+            <div class="contact-actions">
+                <a class="contact-button" href="mailto:travisgantt2014@gmail.com"><i class="fa-solid fa-envelope" aria-hidden="true"></i> Email Me!</a>
+                <a class="linkedin-button" href="https://www.linkedin.com/in/travis-gantt-147127264/" target="_blank" rel="noopener noreferrer" aria-label="Visit my LinkedIn profile (opens in a new tab)"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i> LinkedIn</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer page-wrap">
+        <a class="wordmark" href="index.html#home">TG</a>
+        <p>© 2026 Travis Gantt</p>
+        <a href="#top">Back to top ↑</a>
+    </footer>
+    <dialog class="design-lightbox" id="design-lightbox" aria-label="Enlarged design image">
+        <button class="design-lightbox-close" type="button" aria-label="Close enlarged image" autofocus>×</button>
+        <div class="design-lightbox-content">
+            <button class="design-lightbox-nav" type="button" data-lightbox-previous aria-label="Previous design">←</button>
+            <img class="design-lightbox-image" alt="">
+            <button class="design-lightbox-nav" type="button" data-lightbox-next aria-label="Next design">→</button>
+        </div>
+    </dialog>
+    <script src="script.js"></script>
+</body>
+</html>
